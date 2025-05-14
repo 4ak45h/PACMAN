@@ -33,5 +33,6 @@ A **retro-style Pac-Man game** built using **C**, featuring **smooth gameplay, A
 ## 🏗️ Installation & Running  
 ### 🔻 Clone the Repository  
 ```sh
-git clone https://github.com/Prasannaff/Pac-man.git
+git clone https://github.com/4ak45h/Pac-man.git
 cd Pac-man
+"# PACMAN" 
